@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>بیوگرافی بزرگان</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    <nav class="bg-white shadow-lg p-4 flex justify-between items-center">
+        <h1 class="text-xl font-bold">دانشنامه بزرگان</h1>
+        <div class="space-x-4 space-x-reverse">
+            <a href="#" class="text-gray-600">خانه</a>
+            <a href="#" class="text-gray-600">درباره ما</a>
+            <a href="#" class="text-blue-600 font-bold">مدیریت</a>
+        </div>
+    </nav>
+
+    <header class="h-64 flex flex-col justify-center items-center bg-blue-500 text-white">
+        <h2 class="text-4xl mb-4">جستجوی بزرگان</h2>
+        <input type="text" placeholder="نام فرد را جستجو کنید..." class="w-1/2 p-3 rounded-lg text-black outline-none">
+    </header>
+
+    <main class="container mx-auto p-6">
+        <section class="mb-8">
+            <h3 class="text-2xl mb-4">دسته‌بندی‌ها</h3>
+            <div class="flex gap-2 flex-wrap">
+                <span class="bg-gray-200 px-4 py-2 rounded-full cursor-pointer">شعر و ادبیات</span>
+                <span class="bg-gray-200 px-4 py-2 rounded-full cursor-pointer">علم و فناوری</span>
+                <span class="bg-gray-200 px-4 py-2 rounded-full cursor-pointer">سینما و تئاتر</span>
+            </div>
+        </section>
+
+        <section id="people-list" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-4 rounded-xl shadow">
+                <img src="https://via.placeholder.com/300" class="rounded-lg mb-2">
+                <h4 class="text-xl font-bold">سعدی شیرازی</h4>
+                <p class="text-gray-500">شاعر و نویسنده بزرگ پارسی</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl shadow">
+                <img src="https://via.placeholder.com/300" class="rounded-lg mb-2">
+                <h4 class="text-xl font-bold">کریستیانو رونالدو</h4>
+                <p class="text-gray-500">فوتبالیست مشهور جهان</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center p-6 mt-10">
+        <p>توسعه یافته توسط تیم مدیریت سایت - تمامی حقوق محفوظ است</p>
+    </footer>
+
+    <script>
+        // ساختار اولیه داده‌ها
+        let people = [
+            { name: "سعدی", cat: "ادبیات" },
+            { name: "رونالدو", cat: "ورزش" }
+        ];
+
+        // منطق افزودن/مدیریت (نمونه)
+        function addPerson(name, cat) {
+            people.push({ name, cat });
+            console.log("شخص جدید اضافه شد");
+        }
+    </script>
+</body>
+</html>
